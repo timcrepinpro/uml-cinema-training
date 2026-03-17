@@ -27,6 +27,10 @@ class Program
         serie2.Display();
         Serie serie3 = new Serie("The Walking Dead", 11);
         serie3.Display();
+        Viewer viewer1 = new Viewer("John","Doe" ,"john.doe@example.com");
+        Watchlist watchlist1 = new Watchlist("My Watchlist", viewer1);
+        watchlist1.AddItem("Inception");
+        watchlist1.AddItem("The Dark Knight");
         
 
 

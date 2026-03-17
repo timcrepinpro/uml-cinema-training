@@ -1,9 +1,9 @@
 class Movie
 {
-    private string title;
-    private int duration;
-    private Director director;
-    private Studio studio;
+    private string title { get; }
+    private int duration { get; }
+    private Director director { get; }
+    private Studio studio { get; }
     public Movie(string title, int duration, Director director, Studio studio)
     {
         this.title = title;
