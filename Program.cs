@@ -21,6 +21,13 @@ class Program
         playlist1.AddMovie(movie1);
         playlist1.AddMovie(movie2);
         playlist1.Display();
+        Serie serie1 = new Serie("Game of Thrones", 8);
+        serie1.Display();
+        Serie serie2 = new Serie("Stranger Things", 4);
+        serie2.Display();
+        Serie serie3 = new Serie("The Walking Dead", 11);
+        serie3.Display();
+        
 
 
 
